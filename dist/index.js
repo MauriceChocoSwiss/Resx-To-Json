@@ -1,7 +1,48 @@
-import * as fs from 'fs';
-import * as path from 'path';
-import fileSeek from 'fileseek_plus';
-import { Parser as XmlParser } from 'xml2js';
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.convertResx = convertResx;
+// @ts-ignore
+const fs = __importStar(require("fs"));
+// @ts-ignore
+const path = __importStar(require("node:path"));
+const fileseek_plus_1 = __importDefault(require("fileseek_plus"));
+const fast_xml_parser_1 = require("fast-xml-parser");
 class Options {
     mergeCulturesToSingleFile = true;
     generateTypeScriptResourceManager = true;
@@ -41,7 +82,7 @@ class Options {
         }
     }
 }
-export function convertResx(resxInput, outputFolder, options = null) {
+function convertResx(resxInput, outputFolder, options) {
     // Read and validate the users options
     let OptionsInternal = new Options(options);
     // Check if an Input-Path was given
@@ -70,7 +111,7 @@ export function convertResx(resxInput, outputFolder, options = null) {
     }
     return;
 }
-let parser;
+let parser = new fast_xml_parser_1.XMLParser();
 function findFiles(resxInput, recursiveSearch) {
     if (resxInput == null) {
         console.error('No input filepath given');
@@ -105,7 +146,7 @@ function getFilesForPath(inputPath, recursiveSearch) {
         return files;
     }
     //TODO wait for the fileseek maintainer to merge my pull request
-    files = fileSeek(inputPath, /.resx$/, recursiveSearch);
+    files = (0, fileseek_plus_1.default)(inputPath, /.resx$/, recursiveSearch);
     return files;
 }
 function sortFilesByRes(inputFiles, defaultCulture) {
@@ -125,7 +166,7 @@ function sortFilesByRes(inputFiles, defaultCulture) {
 }
 function generateJson(resxFiles, outputFolder, mergeCultures) {
     if (parser == undefined) {
-        parser = new XmlParser();
+        parser = new fast_xml_parser_1.XMLParser();
     }
     //Create the Directory before we write to it
     if (!fs.existsSync(outputFolder)) {
@@ -286,7 +327,7 @@ function generateResourceManager(outputFolder, resourceNameList, isResourcesMerg
             // Gen end
         }`;
     if (withCustomCultureStore) {
-        resxManagerString = 'import { useUserCultureStore } from \'@stores/userCulture\';';
+        resxManagerString = 'import { useUserCultureStore } from \'@sharedStores/userCulture\';';
     }
     resxManagerString += `
         abstract class resourceFile {
@@ -338,7 +379,7 @@ function generateResourceManager(outputFolder, resourceNameList, isResourcesMerg
     fs.writeFileSync(targetPath, resxManagerString, { encoding: 'utf-8' });
 }
 function getResxFileInfo(filePath) {
-    let fileCulture = null;
+    let fileCulture = undefined;
     let nameClean;
     let filename = path.basename(filePath);
     let filenameSplit = filename.split('.');
@@ -349,23 +390,13 @@ function getResxFileInfo(filePath) {
     nameClean = filenameSplit.join('.');
     return {
         name: nameClean,
-        culture: fileCulture
+        culture: fileCulture ?? ''
     };
 }
 function getResxKeyValues(filepath) {
     const resources = {};
-    parser.reset();
     let fileContentString = fs.readFileSync(filepath, { encoding: 'utf-8' });
-    parser.parseString(fileContentString, function (_err, xmlObject) {
-        if (xmlObject == undefined || xmlObject['root'] === undefined || xmlObject.root['data'] === undefined ||
-            xmlObject.root.data == undefined) {
-            return;
-        }
-        for (let i in xmlObject.root.data) {
-            const name = xmlObject.root.data[i].$.name;
-            resources[name] = xmlObject.root.data[i].value.toString();
-        }
-    });
+    parser.parse(fileContentString);
     return resources;
 }
 //# sourceMappingURL=index.js.map

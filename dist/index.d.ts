@@ -8,4 +8,4 @@ export interface res2TsOptions {
     endDynamicTokenChars: string;
     withCustomCultureStore: boolean;
 }
-export declare function convertResx(resxInput: string | string[], outputFolder: string, options?: res2TsOptions): void;
+export declare function convertResx(resxInput: string | string[], outputFolder: string, options: res2TsOptions): void;

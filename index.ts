@@ -1,7 +1,9 @@
+// @ts-ignore
 import * as fs from 'fs';
-import * as path from 'path';
+// @ts-ignore
+import * as path from 'node:path';
 import fileSeek from 'fileseek_plus';
-import {Parser as XmlParser} from 'xml2js';
+import { XMLParser } from 'fast-xml-parser';
 
 export interface res2TsOptions {
     mergeCulturesToSingleFile: boolean;
@@ -64,7 +66,7 @@ class Options implements res2TsOptions {
     }
 }
 
-export function convertResx(resxInput: string | string[], outputFolder: string, options: res2TsOptions = null): void {
+export function convertResx(resxInput: string | string[], outputFolder: string, options: res2TsOptions): void {
 
     // Read and validate the users options
     let OptionsInternal = new Options(options);
@@ -103,7 +105,7 @@ export function convertResx(resxInput: string | string[], outputFolder: string, 
     return;
 }
 
-let parser: XmlParser;
+let parser = new XMLParser();
 
 function findFiles(resxInput: string | string[], recursiveSearch: boolean): string[] {
 
@@ -175,7 +177,7 @@ function sortFilesByRes(inputFiles: string [], defaultCulture: string): resxFile
 
 function generateJson(resxFiles: resxFiles, outputFolder: string, mergeCultures: boolean): resourceFileKeyCollection {
     if (parser == undefined) {
-        parser = new XmlParser()
+        parser = new XMLParser()
     }
 
     //Create the Directory before we write to it
@@ -379,7 +381,7 @@ function generateResourceManager(outputFolder: string,
         }`;
 
     if (withCustomCultureStore) {
-        resxManagerString = 'import { useUserCultureStore } from \'@stores/userCulture\';';
+        resxManagerString = 'import { useUserCultureStore } from \'@sharedStores/userCulture\';';
     }
 
     resxManagerString += `
@@ -434,7 +436,7 @@ function generateResourceManager(outputFolder: string,
 }
 
 function getResxFileInfo(filePath: string): resxFileInfo {
-    let fileCulture: string = null;
+    let fileCulture: string | undefined = undefined;
     let nameClean: string;
 
     let filename: string = path.basename(filePath);
@@ -449,32 +451,16 @@ function getResxFileInfo(filePath: string): resxFileInfo {
 
     return {
         name: nameClean,
-        culture: fileCulture
+        culture: fileCulture ?? ''
     }
 }
 
 function getResxKeyValues(filepath: string): resxKeyValues {
 
     const resources: resxKeyValues = {};
-
-    parser.reset();
-
     let fileContentString = fs.readFileSync(filepath, {encoding: 'utf-8'})
 
-    parser.parseString(fileContentString, function (_err: any, xmlObject: any) {
-
-        if (xmlObject == undefined || xmlObject['root'] === undefined || xmlObject.root['data'] === undefined ||
-            xmlObject.root.data == undefined) {
-
-            return;
-        }
-
-        for (let i in xmlObject.root.data) {
-            const name = xmlObject.root.data[i].$.name;
-            resources[name] = xmlObject.root.data[i].value.toString();
-        }
-
-    });
+    parser.parse(fileContentString);
 
     return resources;
 }
