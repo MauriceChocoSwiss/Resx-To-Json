@@ -1,19 +1,18 @@
 {
-	"compilerOptions": {
-		"declaration": true,
-		"module": "nodenext",
-        "moduleResolution": "nodenext",
-		"noImplicitAny": true ,
-		"noImplicitThis": true,
-		"noImplicitReturns": true,
-        "outDir": "dist",     
-		"target": "ESNext",
-		"sourceMap": true
-	},
-	"compileOnSave": true,
-	"files": [
-		"./index.ts",
-		"./test",
-		"node_modules/.pnpm/@types+node@26.6.12/node_modules/@types/node/module.d.ts"
-	]
+  "compilerOptions": {
+    "declaration": true,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "outDir": "dist",
+    "target": "esnext",
+    "sourceMap": true
+  },
+  "compileOnSave": true,
+  "files": [
+    "./index.ts",
+    "./test.ts"
+  ]
 }

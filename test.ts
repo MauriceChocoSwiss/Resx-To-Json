@@ -1,3 +1,4 @@
+// @ts-ignore
 import {convertResx} from './index.ts';
 //resxConv('./test/', 'resOut', {defaultResxCulture: 'de', mergeCulturesToSingleFile: true, generateTypeScriptResourceManager: true, searchRecursive: true });
 
@@ -11,7 +12,9 @@ export function Zob() {
             generateTypeScriptResourceManager: true,
             searchRecursive: false,
             ressourcesManagerName: 'WebTrads',
-            withCustomCultureStore: true
+            withCustomCultureStore: true,
+            startDynamicTokenChars: '{{',
+            endDynamicTokenChars: '}}'
         });
     }
 }

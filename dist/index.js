@@ -111,7 +111,6 @@ function convertResx(resxInput, outputFolder, options) {
     }
     return;
 }
-let parser = new fast_xml_parser_1.XMLParser();
 function findFiles(resxInput, recursiveSearch) {
     if (resxInput == null) {
         console.error('No input filepath given');
@@ -154,7 +153,7 @@ function sortFilesByRes(inputFiles, defaultCulture) {
     for (let file of inputFiles) {
         //Filename and Culture
         let info = getResxFileInfo(file);
-        if (info.culture == null) {
+        if (info.culture == null || info.culture === "") {
             info.culture = defaultCulture;
         }
         if (!Object.hasOwnProperty.call(sorted, info.name)) {
@@ -165,9 +164,6 @@ function sortFilesByRes(inputFiles, defaultCulture) {
     return sorted;
 }
 function generateJson(resxFiles, outputFolder, mergeCultures) {
-    if (parser == undefined) {
-        parser = new fast_xml_parser_1.XMLParser();
-    }
     //Create the Directory before we write to it
     if (!fs.existsSync(outputFolder)) {
         fs.mkdirSync(outputFolder, { recursive: true });
@@ -395,8 +391,22 @@ function getResxFileInfo(filePath) {
 }
 function getResxKeyValues(filepath) {
     const resources = {};
+    const options = {
+        ignoreAttributes: false,
+        jPath: false
+    };
+    const parser = new fast_xml_parser_1.XMLParser(options);
     let fileContentString = fs.readFileSync(filepath, { encoding: 'utf-8' });
-    parser.parse(fileContentString);
+    const parsed = parser.parse(fileContentString);
+    if (parsed == undefined || parsed['root'] === undefined || parsed.root['data'] === undefined ||
+        parsed.root.data == undefined) {
+        // @ts-ignore
+        return;
+    }
+    for (let i in parsed.root.data) {
+        const name = parsed.root.data[i]['@_name'];
+        resources[name] = parsed.root.data[i].value.toString();
+    }
     return resources;
 }
 //# sourceMappingURL=index.js.map

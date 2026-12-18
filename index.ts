@@ -464,6 +464,7 @@ function getResxKeyValues(filepath: string): resxKeyValues {
 
     if (parsed == undefined || parsed['root'] === undefined || parsed.root['data'] === undefined ||
         parsed.root.data == undefined) {
+        // @ts-ignore
         return;
     }
 
