@@ -21,6 +21,9 @@ importers:
       '@types/xml2js':
         specifier: ^0.4.14
         version: 0.4.14
+      run-func:
+        specifier: ^3.0.0
+        version: 3.0.0
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -176,6 +179,11 @@ packages:
     resolution: {integrity: sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ==}
     engines: {node: '>=14.0.0'}
 
+  run-func@3.0.0:
+    resolution: {integrity: sha512-RZwVzBrD7biV5CiAgwEUdaRGt0hLjBrhn4PqemBuNogH9Sc/8Bv8p+6F6AweU5bxZXsb3Mxltgu+/f+TGi0udA==}
+    engines: {node: '>=10.0.0', npm: '>=6.0.0'}
+    hasBin: true
+
   strnum@2.5.1:
     resolution: {integrity: sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==}
 
@@ -284,6 +292,8 @@ snapshots:
   is-unsafe@2.0.3: {}
 
   path-expression-matcher@1.6.2: {}
+
+  run-func@3.0.0: {}
 
   strnum@2.5.1:
     dependencies:

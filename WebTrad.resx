@@ -1,0 +1,961 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+                id="root"
+                xmlns="">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+    <data name="CHANGEDEMAILCONFIRMATION_MAIL_OBJECT" xml:space="preserve">
+        <value>Email de confirmation de votre adresse mail sur ScanAlerte</value>
+    </data>
+    <data name="RESETPASSWORDREQUEST_MAIL_OBJECT" xml:space="preserve">
+        <value>Reset du mot de passe sur ScanAlerte</value>
+    </data>
+    <data name="USER_MUST_HAVE_EMAIL" xml:space="preserve">
+        <value>L'utilisateur doit avoir un email</value>
+    </data>
+    <data name="EMAIL_EMPTY_OR_INVALID" xml:space="preserve">
+        <value>Email vide ou invalide</value>
+    </data>
+    <data name="USERNAME_EMPTY" xml:space="preserve">
+        <value>Nom d'utilisateur vide</value>
+    </data>
+    <data name="ERROR_DURING_REGISTER" xml:space="preserve">
+        <value>Erreur lors de la création du compte, veuillez vérifier les informations.</value>
+    </data>
+    <data name="INVALID_EMAIL_OR_PASSWORD" xml:space="preserve">
+        <value>Email ou mot de passe invalide</value>
+    </data>
+    <data name="EMAIL_CONFIRMED" xml:space="preserve">
+        <value>Email confirmé !</value>
+    </data>
+    <data name="UNKNOWN_ERROR" xml:space="preserve">
+        <value>Une erreur non gérée est survenue</value>
+    </data>
+    <data name="USER_NOT_FOUND" xml:space="preserve">
+        <value>Utilisateur introuvable</value>
+    </data>
+    <data name="RESET_SHARED_2FA_KEY_WARNING" xml:space="preserve">
+        <value>Le token fourni dans le requete est invalide, merci de fournir un token correcte pour activer le 2FA</value>
+    </data>
+    <data name="MFA_CODE_EMPTY" xml:space="preserve">
+        <value>Aucun code 2FA n'a été fourni dans la requete. Un code valide est necessaire pour activer le 2FA</value>
+    </data>
+    <data name="MFA_TOKEN_INVALID" xml:space="preserve">
+        <value>Le code fourni dans le requete est invalide, merci de fournir un code correcte pour activer le 2FA</value>
+    </data>
+    <data name="OLD_PASSWORD_REQUIRED" xml:space="preserve">
+        <value>Ancien mot de passe obligatoire</value>
+    </data>
+    <data name="UPDATE_ERROR" xml:space="preserve">
+        <value>Erreur lors de la mise à jour</value>
+    </data>
+    <data name="ROLE_ALREADY_EXIST" xml:space="preserve">
+        <value>Un role avec ce nom existe déjà.</value>
+    </data>
+    <data name="UNKNOWN_EXCEPTION" xml:space="preserve">
+        <value>Une erreur interne est survenue, veuillez recharger la page.</value>
+    </data>
+    <data name="ROLE_UPDATED" xml:space="preserve">
+        <value>Role mis à jour</value>
+    </data>
+    <data name="ERROR_VALIDATING_MODEL" xml:space="preserve">
+        <value>Erreur de validation du model</value>
+    </data>
+    <data name="OUPS_ERROR" xml:space="preserve">
+        <value>Oups, il y a eu une erreur !</value>
+    </data>
+    <data name="LOGIN_SUCCESS" xml:space="preserve">
+        <value>Connexion réussi</value>
+    </data>
+    <data name="USERNAME" xml:space="preserve">
+        <value>Nom d'utilisateur</value>
+    </data>
+    <data name="LOGIN" xml:space="preserve">
+        <value>Identifiant</value>
+    </data>
+    <data name="PASSWORD" xml:space="preserve">
+        <value>Mot de passe</value>
+    </data>
+    <data name="FIELD_REQUIRED" xml:space="preserve">
+        <value>Ce champ est requis</value>
+    </data>
+    <data name="FORGOT_PASSWORD" xml:space="preserve">
+        <value>Mot de passe oublié</value>
+    </data>
+    <data name="REGISTER" xml:space="preserve">
+        <value>S'enregistrer</value>
+    </data>
+    <data name="CONNECTION" xml:space="preserve">
+        <value>Connexion</value>
+    </data>
+    <data name="OR" xml:space="preserve">
+        <value>Ou</value>
+    </data>
+    <data name="INVALID_MAIL_FORMAT" xml:space="preserve">
+        <value>Format d'adresse mail invalide</value>
+    </data>
+    <data name="EMAIL_SENT" xml:space="preserve">
+        <value>Email envoyé</value>
+    </data>
+    <data name="SEND" xml:space="preserve">
+        <value>Envoyer</value>
+    </data>
+    <data name="REGISTRATION_SUCCESS" xml:space="preserve">
+        <value>Enregistrement réussi !</value>
+    </data>
+    <data name="CULTURE" xml:space="preserve">
+        <value>Langue</value>
+    </data>
+    <data name="CONFIRM_PASSWORD" xml:space="preserve">
+        <value>Confirmation mot de passe</value>
+    </data>
+    <data name="PASSWORD_NOT_SAME" xml:space="preserve">
+        <value>Les mots de passe sont différents</value>
+    </data>
+    <data name="AT_LEAST_EIGHT_CHARS" xml:space="preserve">
+        <value>Doit contenir au moins 8 charactères</value>
+    </data>
+    <data name="PASSWORD_RULE" xml:space="preserve">
+        <value>Le mot de passe doit contenir au moins 1 majuscule, 1 minuscule, 1 chiffre et 1 charactère spécial.</value>
+    </data>
+    <data name="MY_ACCOUNT" xml:space="preserve">
+        <value>Mon compte</value>
+    </data>
+    <data name="LOGOUT" xml:space="preserve">
+        <value>Déconnexion</value>
+    </data>
+    <data name="LOGGED_OUT" xml:space="preserve">
+        <value>Déconnecté !</value>
+    </data>
+    <data name="MY_CONTRIBUTIONS" xml:space="preserve">
+        <value>Mes contributions</value>
+    </data>
+    <data name="MY_SETTINGS" xml:space="preserve">
+        <value>Mes réglages</value>
+    </data>
+    <data name="EMAIL" xml:space="preserve">
+        <value>Email</value>
+    </data>
+    <data name="SAVE" xml:space="preserve">
+        <value>Enregistrer</value>
+    </data>
+    <data name="ADD" xml:space="preserve">
+        <value>Ajouter</value>
+    </data>
+    <data name="DELETE" xml:space="preserve">
+        <value>Supprimer</value>
+    </data>
+    <data name="MY_IDENTITY" xml:space="preserve">
+        <value>Mes infos de connexion</value>
+    </data>
+    <data name="NEW_EMAIL" xml:space="preserve">
+        <value>Nouvel email</value>
+    </data>
+    <data name="OLD_PASSWORD" xml:space="preserve">
+        <value>Ancien mot de passe</value>
+    </data>
+    <data name="NEW_PASSWORD" xml:space="preserve">
+        <value>Nouveau mot de passe</value>
+    </data>
+    <data name="USER_UPDATED" xml:space="preserve">
+        <value>Utilisateur mis à jour</value>
+    </data>
+    <data name="USER_IDENTITY_UPDATE_DESCRIPTION" xml:space="preserve">
+        <value>Un email sera envoyer pour confirmer les modifications</value>
+    </data>
+    <data name="USER_ALREADY_IN_ROLE" xml:space="preserve">
+        <value>L'utilisateur est déjà dans le role : {{ roleName }}.</value>
+    </data>
+    <data name="USER_NOT_IN_ROLE" xml:space="preserve">
+        <value>L'utilisateur n'est pas dans le role : {{ roleName }}.</value>
+    </data>
+    <data name="YOU_DONT_HAVE_ACCESS" xml:space="preserve">
+        <value>Vous n'avez pas accès</value>
+    </data>
+    <data name="NIGHT_MODE" xml:space="preserve">
+        <value>Mode nuit</value>
+    </data>
+    <data name="COMMENT" xml:space="preserve">
+        <value>Commentaire</value>
+    </data>
+    <data name="START_DATE" xml:space="preserve">
+        <value>Date de début</value>
+    </data>
+    <data name="END_DATE" xml:space="preserve">
+        <value>Date de fin</value>
+    </data>
+    <data name="PLEASE_SELECT_A_VALID_VALUE" xml:space="preserve">
+        <value>Veuillez séléctionner une valeur valide</value>
+    </data>
+    <data name="NAME" xml:space="preserve">
+        <value>Nom</value>
+    </data>
+    <data name="SHORT_NAME" xml:space="preserve">
+        <value>Nom court</value>
+    </data>
+    <data name="DESCRIPTION" xml:space="preserve">
+        <value>Déscription</value>
+    </data>
+    <data name="COUNTRY" xml:space="preserve">
+        <value>Pays</value>
+    </data>
+    <data name="INACTIVE_USER" xml:space="preserve">
+        <value>Utilisateur inactif</value>
+    </data>
+    <data name="UPLOADING" xml:space="preserve">
+        <value>Envoi en cours</value>
+    </data>
+    <data name="ON" xml:space="preserve">
+        <value>sur</value>
+    </data>
+    <data name="ITEMS" xml:space="preserve">
+        <value>Items</value>
+    </data>
+    <data name="UNSAVED_MODIFICATIONS" xml:space="preserve">
+        <value>Modifications non sauvegardées</value>
+    </data>
+    <data name="UNSAVED_MODIFICATIONS_DESCRIPTION" xml:space="preserve">
+        <value>Des modifications non sauvegardées sont en attentes, voulez vous vraiment les annuler ?</value>
+    </data>
+    <data name="UPLOAD_NOT_SENT" xml:space="preserve">
+        <value>Fichiers non envoyés</value>
+    </data>
+    <data name="UPLOAD_NOT_SENT_DESC" xml:space="preserve">
+        <value>Un ou plusieurs fichiers n'ont pas étés envoyés avant la sauvagarde des modifications, ceux-ci ne seront pas sauvegardés, voulez-vous continuer ?</value>
+    </data>
+    <data name="UPLOAD_WITH_ERROR" xml:space="preserve">
+        <value>Fichiers en erreur</value>
+    </data>
+    <data name="UPLOAD_WITH_ERROR_DESC" xml:space="preserve">
+        <value>Des fichiers n'ont pas correctement étaient uploadés et ne seront pas sauvegardés, voulez vous continuer ?</value>
+    </data>
+    <data name="NAME_OR_COMBINAISON_ALREADY_EXIST" xml:space="preserve">
+        <value>Ce nom ou cette combinaison existe déjà</value>
+    </data>
+    <data name="LOGIN_MICROSOFT" xml:space="preserve">
+        <value>Connexion avec Microsoft</value>
+    </data>
+    <data name="MFA_PAGE_TITLE" xml:space="preserve">
+        <value>Configuration de l'authentification Multi-facteurs</value>
+    </data>
+    <data name="INFORMATIONS" xml:space="preserve">
+        <value>Informations</value>
+    </data>
+    <data name="MFA_PAGE_SETUP_STEP_GUIDE_1" xml:space="preserve">
+        <value>Pour utiliser une application d'authentification, suivez les étapes suivantes :</value>
+    </data>
+    <data name="MFA_PAGE_SETUP_STEP_GUIDE_2" xml:space="preserve">
+        <value>Téléchargez une application d'authentification comme Microsoft Authenticator pour</value>
+    </data>
+    <data name="AND" xml:space="preserve">
+        <value>Et</value>
+    </data>
+    <data name="MFA_PAGE_SETUP_STEP_GUIDE_3" xml:space="preserve">
+        <value>ou Google Authenticator pour</value>
+    </data>
+    <data name="MFA_PAGE_SETUP_STEP_GUIDE_4" xml:space="preserve">
+        <value>Scannez le QR Code ou entrez manuellement cette clé {{maKey}} dans votre application d'authentification.</value>
+    </data>
+    <data name="MFA_PAGE_SETUP_STEP_GUIDE_5" xml:space="preserve">
+        <value>Une fois le QR Code scanné ou le code saisi dans votre application, votre application d'authentification vous fournira un code unique. Entrez ce code ci-dessous pour valider l'activation de votre 2FA.</value>
+    </data>
+    <data name="VERIFICATION_CODE" xml:space="preserve">
+        <value>Code de validation</value>
+    </data>
+    <data name="VERIFY" xml:space="preserve">
+        <value>Vérifier</value>
+    </data>
+    <data name="SIX_DIGIT_REQUIRED" xml:space="preserve">
+        <value>6 chiffres requis</value>
+    </data>
+    <data name="DIGIT_ONLY" xml:space="preserve">
+        <value>Chiffre uniquement</value>
+    </data>
+    <data name="MFA_RECOVERY_CODES_1" xml:space="preserve">
+        <value>Sauvegardé ce code en lieu sûr.</value>
+    </data>
+    <data name="MFA_RECOVERY_CODE_WARNING" xml:space="preserve">
+        <value>Si vous perdez votre appareil et que vous n'avez pas accès à ce code de récupération, vous perdrez l'accès à votre compte.</value>
+    </data>
+    <data name="MFA_RECOVERY_CODES" xml:space="preserve">
+        <value>Codes de récupération</value>
+    </data>
+    <data name="MFA_CODE" xml:space="preserve">
+        <value>Code de vérification 2FA</value>
+    </data>
+    <data name="USE_RECOVERY_CODES_INSTEAD" xml:space="preserve">
+        <value>Utiliser un code de récupération à la place</value>
+    </data>
+    <data name="ZONES" xml:space="preserve">
+        <value>Zones</value>
+    </data>
+    <data name="THREATS" xml:space="preserve">
+        <value>Menaces</value>
+    </data>
+    <data name="CONTACTS" xml:space="preserve">
+        <value>Contacts</value>
+    </data>
+    <data name="ADMIN" xml:space="preserve">
+        <value>Admin</value>
+    </data>
+    <data name="LOGS" xml:space="preserve">
+        <value>Logs</value>
+    </data>
+    <data name="ZONES_LIST_TITLE_DESCRIPTION" xml:space="preserve">
+        <value>Gérez les zones à sécuriser.</value>
+    </data>
+    <data name="ADD_ZONE" xml:space="preserve">
+        <value>Ajouter une zone</value>
+    </data>
+    <data name="EXISTING_ZONES" xml:space="preserve">
+        <value>Zones existantes</value>
+    </data>
+    <data name="EXISTING_ZONES_DESCRIPTION" xml:space="preserve">
+        <value>Modifier les informations d'une zone en cliquant dessus.</value>
+    </data>
+    <data name="DOWNLOAD_QRCODE" xml:space="preserve">
+        <value>Télécharger le QR (PDF)</value>
+    </data>
+    <data name="SHORT_DESCRIPTION" xml:space="preserve">
+        <value>Description courte</value>
+    </data>
+    <data name="ZONE_NAME" xml:space="preserve">
+        <value>Nom de la zone</value>
+    </data>
+    <data name="CANCEL" xml:space="preserve">
+        <value>Annuler</value>
+    </data>
+    <data name="UPDATED_DATAS" xml:space="preserve">
+        <value>Données mises à jour</value>
+    </data>
+    <data name="INSERTED_DATAS" xml:space="preserve">
+        <value>Donnés enregistrées</value>
+    </data>
+    <data name="UPDATE" xml:space="preserve">
+        <value>Mettre à jour</value>
+    </data>
+    <data name="INSERT" xml:space="preserve">
+        <value>Ajouter</value>
+    </data>
+    <data name="AVAILABLE_ICONS" xml:space="preserve">
+        <value>Icones disponibles</value>
+    </data>
+    <data name="ADD_ZONE_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pour créer une nouvelle zone.</value>
+    </data>
+    <data name="EDIT_ZONE" xml:space="preserve">
+        <value>Modifier une zone</value>
+    </data>
+    <data name="EDIT_ZONE_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pour modifier la zone.</value>
+    </data>
+    <data name="THREATS_LIST_TITLE_DESCRIPTION" xml:space="preserve">
+        <value>Gérez les menaces potentielles.</value>
+    </data>
+    <data name="EXISTING_THREATS_DESCRIPTION" xml:space="preserve">
+        <value>Modifier les informations d'une menace en cliquant dessus.</value>
+    </data>
+    <data name="EXISTING_THREATS" xml:space="preserve">
+        <value>Menaces existantes</value>
+    </data>
+    <data name="EDIT_THREAT" xml:space="preserve">
+        <value>Editer une menace</value>
+    </data>
+    <data name="ADD_THREAT" xml:space="preserve">
+        <value>Ajouter une menace</value>
+    </data>
+    <data name="EDIT_THREAT_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pouréditer une menace.</value>
+    </data>
+    <data name="ADD_THREAT_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pour créer une nouvelle menace.</value>
+    </data>
+    <data name="THREAT_NAME" xml:space="preserve">
+        <value>Nom de la menace</value>
+    </data>
+    <data name="WHAT_TO_DO" xml:space="preserve">
+        <value>Conduite à tenir</value>
+    </data>
+    <data name="ADD_ALERTE_CONTACT" xml:space="preserve">
+        <value>Ajouter un contact</value>
+    </data>
+    <data name="ALERTE_CONTACTS_LIST" xml:space="preserve">
+        <value>Liste des contacts</value>
+    </data>
+    <data name="ALERTE_CONTACT_LIST_DESCRIPTION" xml:space="preserve">
+        <value>Gérez vos contacts et leurs informations</value>
+    </data>
+    <data name="EDIT_ALERTE_CONTACT" xml:space="preserve">
+        <value>Editer un contact</value>
+    </data>
+    <data name="FIRSTNAME" xml:space="preserve">
+        <value>Prénom</value>
+    </data>
+    <data name="PHONE_NUMBER" xml:space="preserve">
+        <value>Numéro de téléphone</value>
+    </data>
+    <data name="SERVICES" xml:space="preserve">
+        <value>Services</value>
+    </data>
+    <data name="PHONE_NUMBER_ERROR" xml:space="preserve">
+        <value>Numéro de téléphone invalide</value>
+    </data>
+    <data name="SMS_BODY" xml:space="preserve">
+        <value>-ScanAlerte-
+
+{{threatTitle}} détécté en zone {{zoneName}}.
+
+-Conduites à tenir-
+{{instructions}}</value>
+    </data>
+    <data name="SEARCH_CONTACTS" xml:space="preserve">
+        <value>Rechercher des contacts </value>
+    </data>
+    <data name="ALL" xml:space="preserve">
+        <value>Tous</value>
+    </data>
+    <data name="ADMINS_LIST_TITLE_DESCRIPTION" xml:space="preserve">
+        <value>Gérez les comptes administrateurs secondaires et déclenchez des alertes de test personnalisées.</value>
+    </data>
+    <data name="ADMINS_LIST_TITLE" xml:space="preserve">
+        <value>Gestion des Comptes Administrateurs</value>
+    </data>
+    <data name="ADD_ADMIN" xml:space="preserve">
+        <value>Ajouter un admin</value>
+    </data>
+    <data name="EXISTING_ADMINS" xml:space="preserve">
+        <value>Comptes administrateurs existants</value>
+    </data>
+    <data name="EDIT_ADMIN" xml:space="preserve">
+        <value>Editer un administrateur</value>
+    </data>
+    <data name="EDIT_ADMIN_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pour modifier l'administrateur.</value>
+    </data>
+    <data name="ADD_ADMIN_DESCRIPTION" xml:space="preserve">
+        <value>Veuillez remplir les informations ci-contre pour créer un nouvel administrateur.</value>
+    </data>
+    <data name="DELETED" xml:space="preserve">
+        <value>Supprimé</value>
+    </data>
+    <data name="DELETE_WARNING_TITLE" xml:space="preserve">
+        <value>Etes-vous sûr de vouloir supprimer ?</value>
+    </data>
+    <data name="CONTACT_EXISTS" xml:space="preserve">
+        <value>Un contact existe déjà avec ce nom et prénom ou numero de téléphone</value>
+    </data>
+    <data name="THREAT_EXISTS" xml:space="preserve">
+        <value>Une menace avec ce nom exist déjà</value>
+    </data>
+    <data name="ZONE_EXISTS" xml:space="preserve">
+        <value>Une zone avec ce nom existe déjà</value>
+    </data>
+    <data name="ADMINISTRATOR_EXISTS" xml:space="preserve">
+        <value>Un admin avec ce nom et prénom existe déjà</value>
+    </data>
+    <data name="REGENERATE_QR_CODE" xml:space="preserve">
+        <value>Regénérer le QR code</value>
+    </data>
+    <data name="RESET_QRCODE_WARNING" xml:space="preserve">
+        <value>Attention , vous allez recréer le QRCode pour cette zone, cela va supprimer l'actuel et en créer un nouveau !</value>
+    </data>
+    <data name="PASSWORD_CREATED" xml:space="preserve">
+        <value>Mot de passe créé</value>
+    </data>
+    <data name="PASSWORD_MISMATCH" xml:space="preserve">
+        <value>Le mot de passe n'est pas identique à la confirmation</value>
+    </data>
+    <data name="PASSWORD_CREATION" xml:space="preserve">
+        <value>Créez votre mot de passe pour valider la création de votre compte.</value>
+    </data>
+    <data name="PASSWORD_CREATION_DESCRIPTION" xml:space="preserve">
+        <value>Renseignez votre adresse mail, mot de passe et confirmez le pour valider ce formulaire. Une fois votre mot de passe créé, vous pourez vous connecter avec.</value>
+    </data>
+    <data name="INVALIDTOKEN" xml:space="preserve">
+        <value>Code  de confirmation non valide</value>
+    </data>
+    <data name="SSOADMININVITATION_MAIL_OBJECT" xml:space="preserve">
+        <value>Invitation à rejoindre l'équipe d'admin de votre entreprise sur ScanAlerte</value>
+    </data>
+    <data name="MAIN_LOGIN_TITLE" xml:space="preserve">
+        <value>Accès sécurisé ScanAlerte</value>
+    </data>
+    <data name="MAIN_LOGIN_SUBTITLE" xml:space="preserve">
+        <value>Accéder à votre tableau de bord d'administration sécurisé</value>
+    </data>
+    <data name="ADMINACCOUNTCREATEDWELCOME_MAIL_OBJECT" xml:space="preserve">
+        <value>Votre compte sur ScanAlerte est prêt !</value>
+    </data>
+    <data name="RESSEND_PASSWORD_CREATION_MAIL" xml:space="preserve">
+        <value>Renvoyer le mail de création de mot de passe</value>
+    </data>
+    <data name="ADMINPASSWORDCREATION_MAIL_OBJECT" xml:space="preserve">
+        <value>Finalisez la création de votre compte sur ScanAlerte</value>
+    </data>
+    <data name="ADD_LOCAL_ADMIN" xml:space="preserve">
+        <value>Ajouter un administrateur avec connexion standard</value>
+    </data>
+    <data name="ADD_SSO_ADMIN" xml:space="preserve">
+        <value>Ajouter un administrateur avec connexion externe (SSO)</value>
+    </data>
+    <data name="PROVIDER" xml:space="preserve">
+        <value>Fournisseur</value>
+    </data>
+    <data name="MICROSOFT" xml:space="preserve">
+        <value>Microsoft</value>
+    </data>
+    <data name="RESETPASSWORDCONFIRMATION_MAIL_OBJECT" xml:space="preserve">
+        <value>Confirmation de réinitialisation de votre mot de passe sur ScanAlerte</value>
+    </data>
+    <data name="DELETEDADMINACCOUNT_MAIL_OBJECT" xml:space="preserve">
+        <value>Suppression de votre accès administrateur</value>
+    </data>
+    <data name="UPDATE_MY_INFORMATIONS" xml:space="preserve">
+        <value>Mettre à jour mes informmations</value>
+    </data>
+    <data name="ACTUAL_EMAIL_IS" xml:space="preserve">
+        <value>Votre adresse mail actuelle est : </value>
+    </data>
+    <data name="SETUP_MFA_APP" xml:space="preserve">
+        <value>Configurer une app d'authentification</value>
+    </data>
+    <data name="RESET_MFA_KEY" xml:space="preserve">
+        <value>Réinitialiser la clé 2FA</value>
+    </data>
+    <data name="GENERATE_MFA_RECOVERY_CODES" xml:space="preserve">
+        <value>Génére de nouveau codes de récupération 2FA</value>
+    </data>
+    <data name="NO_MFA_RECOVERY_CODES_LEFT" xml:space="preserve">
+        <value>Vous n'avez plus de codes de récupération</value>
+    </data>
+    <data name="MFA_RECOVERY_CODES_MANDATORY" xml:space="preserve">
+        <value>Vous devez générer un nouveau set de code de récupération pour pouvoir les utiliser pour vous logger</value>
+    </data>
+    <data name="ONE_MFA_RECOVERY_CODE_LEFT" xml:space="preserve">
+        <value>Il vous reste un seul code de récupération utilisable</value>
+    </data>
+    <data name="YOU_CAN_GEN_MFA_RECOVERY_CODES" xml:space="preserve">
+        <value>Vous pouvez regénérer un set de codes de récupération</value>
+    </data>
+    <data name="MANY_MFA_RECOVERY_CODES_LEFT" xml:space="preserve">
+        <value>Il vous reste {{ number }} codes de récupération.</value>
+    </data>
+    <data name="YOU_SHOULD_GEN_MFA_RECOVERY_CODES" xml:space="preserve">
+        <value>Vous devriez générer un nouveau set de code de récupération</value>
+    </data>
+    <data name="MFA_RECREATE_RECOVERY_CODES_WARNING_1" xml:space="preserve">
+        <value>Générer de nouveaux codes de récupération ne change pas les clés utilisés dans les app d'authentification. Si vous voulez changer la clé utilisé dans une app d'authentification, vous devriez </value>
+    </data>
+    <data name="MFA_RECREATE_RECOVERY_CODES_WARNING_2" xml:space="preserve">
+        <value>réinitialiser votre clé d'authentification
+</value>
+    </data>
+    <data name="MFA_RESET_WARNING" xml:space="preserve">
+        <value>Si vous réinitialisez votre clé d'authentification, votre app d'authentification ne fonctionnera plus tant que vous ne l'aurez pas reconfiguré avec cette nouvelle clé.
+
+                        Ce processus déactivera la double authentification jusqu'à ce que vous configuriez votre application d'authentification. Si vous ne complétez le processus, vous risquez de perdre l'accès a votre compte.</value>
+    </data>
+    <data name="MFA_RESET_SUCCESS" xml:space="preserve">
+        <value>Votre clé d'authentification à bien été réinitialisée, vous devez configurer votre app d'authentification avec cette nouvelle clé.</value>
+    </data>
+    <data name="RESET_RECOVERY_CODES" xml:space="preserve">
+        <value>Réinitialiser les codes de récupération</value>
+    </data>
+    <data name="TEST" xml:space="preserve">
+        <value>Test</value>
+    </data>
+    <data name="MANUAL_TRIGGER_ALERT" xml:space="preserve">
+        <value>Déclenchement de test manuel d'une alerte</value>
+    </data>
+    <data name="TEXT_EXCEED_MAX_LENGTH" xml:space="preserve">
+        <value>Le texte dépasse la taille maximum, {{ number }} charactères maximum</value>
+    </data>
+    <data name="ZONE" xml:space="preserve">
+        <value>Zone</value>
+    </data>
+    <data name="THREAT" xml:space="preserve">
+        <value>Menace</value>
+    </data>
+    <data name="RECIPIENTS" xml:space="preserve">
+        <value>Destinataires</value>
+    </data>
+    <data name="CUSTOM_INSTRUCTIONS" xml:space="preserve">
+        <value>Instructions personnalisées</value>
+    </data>
+    <data name="SELECT_OR_ENTER_VALUE" xml:space="preserve">
+        <value>Sélectionnez une valeur ou entrez une valeur personnalisée</value>
+    </data>
+    <data name="ONLY_AVAILABLE_WHEN_CUSTOM_THREAT" xml:space="preserve">
+        <value>Uniquement disponible et pris en compte lorsqu'une menace personnalisée est renseignée</value>
+    </data>
+    <data name="ONLY_ONE_VALUE_CAN_BE_SET" xml:space="preserve">
+        <value>Une seule valeur peut être sélectionnée</value>
+    </data>
+    <data name="TEN_RECIPIENTS_MAX" xml:space="preserve">
+        <value>10 destinataires maximum</value>
+    </data>
+    <data name="TEST_SMS_TEXT" xml:space="preserve">
+        <value>-SCANALERTE-
+Ceci est un message de test lancé par {{userName}} vous permettant de tester l'alerte et la bonne réception de SMS.</value>
+    </data>
+    <data name="HOME" xml:space="preserve">
+        <value>Acceuil</value>
+    </data>
+    <data name="ERROR_404" xml:space="preserve">
+        <value>ERREUR 404</value>
+    </data>
+    <data name="PAGE_NOT_FOUND" xml:space="preserve">
+        <value>Page introuvable</value>
+    </data>
+    <data name="ERROR_404_DESCRIPTION" xml:space="preserve">
+        <value>L’adresse que vous avez saisie est incorrecte ou la page n’existe plus. Veuillez vérifier l’URL et
+                revenir à la page précédente.</value>
+    </data>
+    <data name="NAME_MUST_NOT_CONTAINS_SPECIAL_CHAR" xml:space="preserve">
+        <value>Le nom ne doit pas contenir de caractère spéciaux</value>
+    </data>
+    <data name="INSTRUCTIONS_COST_X_SMS" xml:space="preserve">
+        <value>La conduite à tenir ci-dessus consomme : </value>
+    </data>
+    <data name="THIS_TEST_WILL_COST_YOU_X_SMS" xml:space="preserve">
+        <value>Ce test consommera </value>
+    </data>
+    <data name="APP_USAGE" xml:space="preserve">
+        <value>Suivi de conso</value>
+    </data>
+    <data name="APP_USAGE_TITLE" xml:space="preserve">
+        <value>Suivi de consomation</value>
+    </data>
+    <data name="APP_USAGE_DESCRIPTION" xml:space="preserve">
+        <value>Vérifiez votre utilisation mensuelle de SMS et restez informé de votre consommation.</value>
+    </data>
+    <data name="CURRENT_MONTH" xml:space="preserve">
+        <value>Mois en cours</value>
+    </data>
+    <data name="SMS_SENT" xml:space="preserve">
+        <value>SMS envoyé</value>
+    </data>
+    <data name="TRIGGERED_ALERTS" xml:space="preserve">
+        <value>Alertes déclenchées</value>
+    </data>
+    <data name="SMS_CONSUMPTION_THIS_MONTH" xml:space="preserve">
+        <value>Consommation de SMS au cours du mois</value>
+    </data>
+    <data name="SMS_COUNT" xml:space="preserve">
+        <value>Nombre de SMS</value>
+    </data>
+    <data name="DAYS" xml:space="preserve">
+        <value>Jours</value>
+    </data>
+    <data name="PREVIOUS_MONTHS" xml:space="preserve">
+        <value>Mois précédents</value>
+    </data>
+    <data name="MONTH" xml:space="preserve">
+        <value>Mois</value>
+    </data>
+    <data name="ALERTS" xml:space="preserve">
+        <value>Alertes</value>
+    </data>
+    <data name="TRIGGERED_ALERT" xml:space="preserve">
+        <value>Alerte déclenchée</value>
+    </data>
+    <data name="ADMINISTRATOR" xml:space="preserve">
+        <value>Administrateur</value>
+    </data>
+    <data name="ALERTECONTACT" xml:space="preserve">
+        <value>Contact d'alerte</value>
+    </data>
+    <data name="QRCODE" xml:space="preserve">
+        <value>QrCode</value>
+    </data>
+    <data name="EVENTS" xml:space="preserve">
+        <value>Journal des événements</value>
+    </data>
+    <data name="EVENTS_DESCRIPTION" xml:space="preserve">
+        <value>Historique des derniers événements importants.</value>
+    </data>
+    <data name="RECENT_EVENTS" xml:space="preserve">
+        <value>Événements Récents</value>
+    </data>
+    <data name="EVENTS_LIST" xml:space="preserve">
+        <value>Liste triée des événements observés dans le système.</value>
+    </data>
+    <data name="ADDED" xml:space="preserve">
+        <value>Ajouté</value>
+    </data>
+    <data name="MODIFIED" xml:space="preserve">
+        <value>Modifié</value>
+    </data>
+    <data name="ALERTETRIGGERED" xml:space="preserve">
+        <value>Alerte déclenchée</value>
+    </data>
+    <data name="ALERTETESTTRIGGERED" xml:space="preserve">
+        <value>Test déclenché</value>
+    </data>
+    <data name="SEARCH_COMPANY_BY_NAME" xml:space="preserve">
+        <value>Rechercher un site par nom</value>
+    </data>
+    <data name="SITES" xml:space="preserve">
+        <value>Sites</value>
+    </data>
+    <data name="PLEASE_SELECT_SITE_TO_MANAGE" xml:space="preserve">
+        <value>Sélectionner un site à administrer</value>
+    </data>
+    <data name="SITE" xml:space="preserve">
+        <value>Site</value>
+    </data>
+    <data name="MANAGE" xml:space="preserve">
+        <value>Administrer</value>
+    </data>
+    <data name="CHANGE_SITE" xml:space="preserve">
+        <value>Changer de site</value>
+    </data>
+    <data name="ACTUAL_SITE" xml:space="preserve">
+        <value>Site actuel</value>
+    </data>
+    <data name="SENT" xml:space="preserve">
+        <value>Envoyé</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_SUCCESS" xml:space="preserve">
+        <value>Importation des contacts réussie</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR" xml:space="preserve">
+        <value>Erreur durant l'import des contacts</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_INVALID_FILE" xml:space="preserve">
+        <value>Erreur lors de l'import des contacts, fichier invalide</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_FILE_HEADER" xml:space="preserve">
+        <value>Nom;Prénom;Numéro(+33 6 00 00 00 00 / +33612345678);Service</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_FORMAT_ERROR" xml:space="preserve">
+        <value>Erreur de formatage du fichier, veuillez retélécharger le modèle et compléter en gardant son formatage</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_ON_LINE_X" xml:space="preserve">
+        <value>Erreur à la ligne {{ lineNumber }}, veuillez la vérifier</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_IN_NAME_ON_LINE_X" xml:space="preserve">
+        <value>Erreur dans le Nom à la ligne : {{ lineNumber }}</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_IN_FIRSTNAME_ON_LINE_X" xml:space="preserve">
+        <value>Erreur dans le Prénom à la ligne : {{lineNumber }}</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_IN_SERVICE_ON_LINE_X" xml:space="preserve">
+        <value>Erreur dans le nom du service à la ligne : {{ lineNumber }}</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_IN_PHONENUMBER_ON_LINE_X" xml:space="preserve">
+        <value>Erreur dans le numéro de téléphone à la ligne : {{ lineNumber }}</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_DUPLICATE_DATABASE_ON_LINE_X" xml:space="preserve">
+        <value>Erreur, le contacte à la ligne {{ lineNumber }} existe déjà dans la base</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_DUPLICATE_FILE_ON_LINE_X" xml:space="preserve">
+        <value>Erreur, le contact à la ligne {{ lineNumber }} existe déjà dans votre fichier avec ces informations</value>
+    </data>
+    <data name="ALERT_CONTACT_IMPORT_ERROR_INVALID_CELL_COUNT_ON_LINE_X" xml:space="preserve">
+        <value>Erreur, nombre de cellule invalide à la ligne : {{ lineNumber }}</value>
+    </data>
+    <data name="IMPORT_CONTACTS" xml:space="preserve">
+        <value>Import Contact CSV</value>
+    </data>
+    <data name="IMPORT_MODAL_DESCRIPTION" xml:space="preserve">
+        <value>Téléchargez le modèle pour avoir le bon formatage pour l'import.</value>
+    </data>
+    <data name="DOWNLOAD_IMPORT_MODEL" xml:space="preserve">
+        <value>Télécharger le modèle d'import de contact</value>
+    </data>
+    <data name="CRISIS_MANAGEMENT_ACCESS_QUESTION" xml:space="preserve">
+        <value>Accès gestionnaire de crise ?</value>
+    </data>
+    <data name="RESET_PASSWORD" xml:space="preserve">
+        <value>Réinitialisation du mot de passe</value>
+    </data>
+    <data name="SETTING" xml:space="preserve">
+        <value>Configuration</value>
+    </data>
+    <data name="SYSTEM" xml:space="preserve">
+        <value>Système</value>
+    </data>
+    <data name="REPORTS" xml:space="preserve">
+        <value>Rapports</value>
+    </data>
+    <data name="DATE" xml:space="preserve">
+        <value>Date</value>
+    </data>
+    <data name="STATUS" xml:space="preserve">
+        <value>Status</value>
+    </data>
+    <data name="ENTITY_NAME" xml:space="preserve">
+        <value>Nom de l'entité</value>
+    </data>
+    <data name="ENTITY_ID" xml:space="preserve">
+        <value>ID de l'entité</value>
+    </data>
+    <data name="SELECT_DATE" xml:space="preserve">
+        <value>Séléctionner une date</value>
+    </data>
+    <data name="DEFAULT_GROUP_NOT_EDITABLE" xml:space="preserve">
+        <value>Groupe par défaut non modifiable</value>
+    </data>
+    <data name="CONTACT_GROUP" xml:space="preserve">
+        <value>Groupe de diffusion</value>
+    </data>
+    <data name="ADD_SITE" xml:space="preserve">
+        <value>Ajouter un site </value>
+    </data>
+    <data name="EDIT_SITE" xml:space="preserve">
+        <value>Editer un site</value>
+    </data>
+    <data name="ARCHIVE_WARNING_TITLE" xml:space="preserve">
+        <value>Etes-vous sûr de vouloir archiver ce site ?</value>
+    </data>
+    <data name="OPERATIONAL_CHECK_LIST" xml:space="preserve">
+        <value>Checklist opérationnelle pour cette menace</value>
+    </data>
+    <data name="CONTACT_GROUP_EXIST_FR" xml:space="preserve">
+        <value>Un groupe de diffusion avec ce nom existe déjà</value>
+    </data>
+    <data name="CONTACT_GROUP_EXIST_EN" xml:space="preserve">
+        <value>Un groupe de diffusion avec ce nom Anglais existe déjà </value>
+    </data>
+    <data name="CITY" xml:space="preserve">
+        <value>Ville</value>
+    </data>
+    <data name="EMERGENCY_NUMBER" xml:space="preserve">
+        <value>Numéro d'urgence</value>
+    </data>
+    <data name="ADDRESS" xml:space="preserve">
+        <value>Adresse</value>
+    </data>
+    <data name="ZIPCODE" xml:space="preserve">
+        <value>Code postal</value>
+    </data>
+    <data name="RETRY_DELAY" xml:space="preserve">
+        <value>Délai de relance</value>
+    </data>
+    <data name="MAX_RETRY" xml:space="preserve">
+        <value>Nombre maximum de relances</value>
+    </data>
+    <data name="MAX_VALUE_EXCEEDED" xml:space="preserve">
+        <value>Valeur max dépassé ({{ number }})</value>
+    </data>
+    <data name="MIN_VALUE_EXCEEDED" xml:space="preserve">
+        <value>Valeur mini dépassée ({{ number }})</value>
+    </data>
+    <data name="COMPANY" xml:space="preserve">
+        <value>Site</value>
+    </data>
+    <data name="ARCHIVED_COMPANY" xml:space="preserve">
+        <value>Site archivé</value>
+    </data>
+    <data name="SITE_ARCHIVED" xml:space="preserve">
+        <value>Site archivé</value>
+    </data>
+    <data name="LOCATION_REACTIVATED" xml:space="preserve">
+        <value>Site réactivé</value>
+    </data>
+    <data name="REACTIVE_SITE_WARNING_TITLE" xml:space="preserve">
+        <value>Attention, êtes-vous sûr de vouloir réactiver ce site ?</value>
+    </data>
+    <data name="ACTIVE" xml:space="preserve">
+        <value>Actif</value>
+    </data>
+    <data name="INACTIVE" xml:space="preserve">
+        <value>Inactif</value>
+    </data>
+    <data name="CLIENT_ADMIN" xml:space="preserve">
+        <value>Admin Client</value>
+    </data>
+    <data name="CLIENT_ADMIN_DESCRIPTION" xml:space="preserve">
+        <value>Tous les sites et tous les paramètres du compte (confirmation demandée)</value>
+    </data>
+    <data name="ADMIN_SITE" xml:space="preserve">
+        <value>Admin site</value>
+    </data>
+    <data name="ADMIN_SITE_DESCRIPTION" xml:space="preserve">
+        <value>Paramètrage et gestion de crise sur les sites séléctionnés</value>
+    </data>
+    <data name="CRISIS_MANAGER" xml:space="preserve">
+        <value>Gestionnaire de crise</value>
+    </data>
+    <data name="CRISIS_MANAGER_DESCRIPTION" xml:space="preserve">
+        <value>Conduite des crises sur les sites sélectionnés, sans paramètrage</value>
+    </data>
+    <data name="ROLE" xml:space="preserve">
+        <value>Role</value>
+    </data>
+    <data name="CLIENT_ADMIN_CONFIRMATION_TEXT" xml:space="preserve">
+        <value>Êtes-vous sûr de vouloir attribuer le role Admin Client à cet utilisateur ?</value>
+    </data>
+    <data name="TRANSLATED_FIELD_TOO_LONG_ERROR" xml:space="preserve">
+        <value>Le champ {{ fieldName }} dépasse les {{ maxLength }} charactères autorisés pour la culture {{ culture }}.</value>
+    </data>
+    <data name="COMPANY_EXIST" xml:space="preserve">
+        <value>Un site avec ce nom existe déjà</value>
+    </data>
+    <data name="CHECK_LIST_MODELS" xml:space="preserve">
+        <value>Modèles de checklistes</value>
+    </data>
+    <data name="EDIT_CHECKLIST" xml:space="preserve">
+        <value>Editer une checkliste</value>
+    </data>
+    <data name="ADD_CHECKLIST" xml:space="preserve">
+        <value>Ajouter une checklist</value>
+    </data>
+    <data name="LABEL" xml:space="preserve">
+        <value>Intitulé</value>
+    </data>
+    <data name="DESIGNATED_MANAGER" xml:space="preserve">
+        <value>Responsable suggéré</value>
+    </data>
+    <data name="MANDATORY_QUESTION" xml:space="preserve">
+        <value>Obligatoire ?</value>
+    </data>
+    <data name="OUPS_WARNING" xml:space="preserve">
+        <value>Oups, quelque chose c'est mal passé :/</value>
+    </data>
+    <data name="ORDER" xml:space="preserve">
+        <value>Ordre</value>
+    </data>
+    <data name="IMPORT_FROM_MODEL" xml:space="preserve">
+        <value>Importer depuis la bibliothéque</value>
+    </data>
+    <data name="CREATE_CHECKLIST" xml:space="preserve">
+        <value> Créer une checklis</value>
+    </data>
+    <data name="SITE_CHEKLIST" xml:space="preserve">
+        <value>Checklist du site</value>
+    </data>
+    <data name="CONFIRM_CHECKLIST_IMPORT" xml:space="preserve">
+        <value>Une checklist est déjà présente, voulez-vous l'écraser ?</value>
+    </data>
+    <data name="IMPORTED_CHECKLIST_INFO" xml:space="preserve">
+        <value>Checklist importé le {{ date }} depuis le modèle "{{ model }}"</value>
+    </data>
+    <data name="CREATED_CHECKLIST_INFO" xml:space="preserve">
+        <value>Checklist crée le {{ date }}</value>
+    </data>
+    <data name="UPDATED_CHECKLIST_INFO" xml:space="preserve">
+        <value>Checklist mise à jour le {{ date }}</value>
+    </data>
+</root>

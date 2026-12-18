@@ -13,6 +13,7 @@
 	"compileOnSave": true,
 	"files": [
 		"./index.ts",
-		"./test.ts"
+		"./test",
+		"node_modules/.pnpm/@types+node@26.6.12/node_modules/@types/node/module.d.ts"
 	]
 }

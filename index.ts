@@ -3,7 +3,7 @@ import * as fs from 'fs';
 // @ts-ignore
 import * as path from 'node:path';
 import fileSeek from 'fileseek_plus';
-import { XMLParser } from 'fast-xml-parser';
+import {XMLParser} from 'fast-xml-parser';
 
 export interface res2TsOptions {
     mergeCulturesToSingleFile: boolean;
@@ -105,8 +105,6 @@ export function convertResx(resxInput: string | string[], outputFolder: string, 
     return;
 }
 
-let parser = new XMLParser();
-
 function findFiles(resxInput: string | string[], recursiveSearch: boolean): string[] {
 
     if (resxInput == null) {
@@ -161,7 +159,7 @@ function sortFilesByRes(inputFiles: string [], defaultCulture: string): resxFile
         //Filename and Culture
         let info = getResxFileInfo(file);
 
-        if (info.culture == null) {
+        if (info.culture == null || info.culture === "") {
             info.culture = defaultCulture;
         }
 
@@ -176,10 +174,6 @@ function sortFilesByRes(inputFiles: string [], defaultCulture: string): resxFile
 }
 
 function generateJson(resxFiles: resxFiles, outputFolder: string, mergeCultures: boolean): resourceFileKeyCollection {
-    if (parser == undefined) {
-        parser = new XMLParser()
-    }
-
     //Create the Directory before we write to it
     if (!fs.existsSync(outputFolder)) {
         fs.mkdirSync(outputFolder, {recursive: true})
@@ -458,9 +452,25 @@ function getResxFileInfo(filePath: string): resxFileInfo {
 function getResxKeyValues(filepath: string): resxKeyValues {
 
     const resources: resxKeyValues = {};
-    let fileContentString = fs.readFileSync(filepath, {encoding: 'utf-8'})
 
-    parser.parse(fileContentString);
+    const options = {
+        ignoreAttributes: false,
+        jPath: false
+    }
+
+    const parser = new XMLParser(options);
+    let fileContentString = fs.readFileSync(filepath, {encoding: 'utf-8'})
+    const parsed = parser.parse(fileContentString);
+
+    if (parsed == undefined || parsed['root'] === undefined || parsed.root['data'] === undefined ||
+        parsed.root.data == undefined) {
+        return;
+    }
+
+    for (let i in parsed.root.data) {
+        const name = parsed.root.data[i]['@_name'];
+        resources[name] = parsed.root.data[i].value.toString();
+    }
 
     return resources;
 }
